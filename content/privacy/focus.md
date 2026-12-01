@@ -46,9 +46,10 @@ Focus works without a network. It connects only to what you set up:
   from the calendars you select in the system Calendar; accounts there are
   synchronised by iOS. On Android and desktop, it reads the CalDAV calendar
   addresses you enter. Focus never creates or changes calendar entries.
-- Focus no longer includes the FlowSavvy connection. Older Android and desktop
-  builds that still show it send focus minutes and task completions to
-  FlowSavvy only after you connect a FlowSavvy API key.
+- **FlowSavvy (Android and desktop only).** The iPhone app has no FlowSavvy
+  connection. On Android and desktop, Focus offers an optional FlowSavvy
+  connection; only after you add a FlowSavvy API key does it send focus
+  minutes and task completions to FlowSavvy.
 - Links in Settings → About open in your browser only when you tap them.
 
 ## No analytics or tracking
