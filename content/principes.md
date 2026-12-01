@@ -1,16 +1,16 @@
 ---
 title: "Principes"
 description: "How the Établi tools are built: local first, no tracking, stated scope."
-lede: "The rules every tool on the bench follows, and where each repository documents how it meets them."
+lede: "The rules every tool on the bench follows."
 ---
 
 ## Your device, your server
 
 The suite has no shared hosted account and no Établi backend. Server clients
 (Courrier, Doc, Table, Projet, Nuage) connect only to the services you configure
-and need your own credentials. How credentials are stored, what is cached,
-how backups behave and which hosts are contacted is documented per repository. Each app's
-[privacy page](../privacy/) sums it up.
+and need your own credentials. Each app's [privacy page](../privacy/) sets
+out how credentials are stored, what is kept on the device and which hosts are
+contacted.
 
 ## No tracking
 
@@ -27,11 +27,9 @@ code.
 
 ## Stated scope
 
-Each README says what is implemented, what has been verified, on which platform,
-and what is not. Development builds on GitHub Releases are snapshots; they are
-not store-approved releases and do not include later source changes. App Store,
-Google Play and F-Droid publication are separate steps that have not happened
-yet.
+Each tool's page says what it does and what is not implemented yet. All tools
+are in preparation and coming soon; none is available yet, and this site will
+say when one is.
 
 ## One family
 
@@ -47,7 +45,6 @@ Projet, Nuage, Focus, Plume, BranchXO and Lattttice) are dual-licensed: the
 GNU Affero General Public License, version 3 only (AGPL-3.0-only), or a
 commercial licence from the copyright holder (etabli.dev@outlook.com). Recueil
 is proprietary, all rights reserved. Versions published earlier remain
-available under their earlier licences (Apache-2.0; AGPL-3.0 for Recueil). Third-party components
+under their earlier licences (Apache-2.0; AGPL-3.0 for Recueil). Third-party components
 keep their own licences; Atelier and Vitrine list WebR (GPL)
-and the other runtime components in `THIRD_PARTY.md`. Always check
-a repository's `LICENSE` and `NOTICE`.
+and their other runtime components in the app's third-party notices.

@@ -9,24 +9,18 @@
     <div>
       <p class="eyebrow"><a href="{{ .CurrentSection.RelPermalink }}">Outils</a> · <a href="{{ .CurrentSection.RelPermalink }}#{{ $fam.key }}">{{ $fam.kicker }}</a></p>
       <h1>{{ .Title }} <span class="gloss">{{ .Params.gloss }}</span></h1>
+      <p class="notice"><span class="notice-label">Bientôt</span> Coming soon. {{ .Title }} is in preparation and not yet available.</p>
       <p class="lede">{{ .Params.summary }}</p>
       <p class="etymology">{{ .Params.etymology }}</p>
-      <p class="actions">
-        {{ with .Params.site }}<a class="btn btn-primary" href="{{ . }}">Project site&nbsp;↗</a>{{ end }}
-        <a class="btn{{ if not .Params.site }} btn-primary{{ end }}" href="https://github.com/{{ .Params.repo }}" rel="noopener">Repository&nbsp;↗</a>
-        {{ if eq (int .Params.release) 1 }}<a class="btn" href="https://github.com/{{ .Params.repo }}/releases" rel="noopener">Releases&nbsp;↗</a>{{ end }}
-      </p>
     </div>
   </header>
   <div class="outil-grid">
     <div class="prose">{{ .Content }}</div>
     <aside class="facts" aria-label="Facts">
       <dl>
-        <dt>Status</dt><dd>{{ partial "stamp.html" .Params.release }}</dd>
+        <dt>Status</dt><dd>{{ partial "stamp.html" "soon" }}</dd>
         <dt>Platforms</dt><dd>{{ .Params.platforms }}</dd>
         <dt>Built with</dt><dd>{{ .Params.stack }}</dd>
-        <dt>Repository</dt><dd><a href="https://github.com/{{ .Params.repo }}" rel="noopener"><code>{{ .Params.repo }}</code></a></dd>
-        {{ with .Params.site }}<dt>Project site</dt><dd><a href="{{ . }}"><code>{{ replace (strings.TrimSuffix "/" (strings.TrimPrefix "https://" .)) "/" "/<wbr>" | safeHTML }}</code></a></dd>{{ end }}
         <dt>Licence</dt><dd>{{ .Params.licence }}</dd>
         {{ with site.GetPage (printf "/privacy/%s" .File.ContentBaseName) }}<dt>Privacy</dt><dd><a href="{{ .RelPermalink }}">What it stores and sends</a></dd>{{ end }}
       </dl>

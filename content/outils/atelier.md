@@ -4,14 +4,11 @@ gloss: "workshop"
 weight: 1
 family: recherche
 icon: icon-atelier.svg
-repo: "etabli-dev/etabli-atelier"
-site: "https://etabli-dev.github.io/etabli-atelier/"
 summary: "Run R and Python on your phone, fully offline."
 etymology: "An atelier is a workshop: the room where the actual making happens."
 platforms: "Android · iOS"
 stack: "Flutter · WebR · Pyodide"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 1
 ---
 
 ## What it does
@@ -26,12 +23,9 @@ share one virtual filesystem.
 
 ## Where it stands
 
-Android development builds are produced from source. Unsigned iOS simulator and
-device Release builds have been verified. App Store, Google Play and F-Droid
-releases are planned. Desktops are not a target: they already have native R
-and Python.
-
-Runtime licences (WebR is GPL) are listed in the repository's `THIRD_PARTY.md`.
+Coming soon. Atelier is in preparation and not yet available. Desktops are not a
+target: they already have native R and Python. Runtime licences (WebR is GPL)
+are listed in the app's third-party notices.
 
 ## Privacy
 

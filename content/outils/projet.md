@@ -4,14 +4,11 @@ gloss: "project"
 weight: 7
 family: services
 icon: icon-projet.svg
-repo: "etabli-dev/etabli-projet"
-site: "https://etabli-dev.github.io/etabli-projet/"
 summary: "Your OpenProject projects and assigned work packages."
 etymology: "A projet is a plan cast forward: what is meant to be built."
 platforms: "Android · iOS"
 stack: "Swift · Kotlin"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 1
 ---
 
 ## What it does
@@ -24,8 +21,8 @@ Projet lists your OpenProject projects and the work packages assigned to you.
 
 ## Where it stands
 
-A debug-signed Android development APK (v0.1.0) is on GitHub Releases. Changing
-assignments is not implemented.
+Coming soon. Projet is in preparation and not yet available. Changing
+assignments is not implemented yet.
 
 ## Privacy
 

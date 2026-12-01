@@ -4,14 +4,11 @@ gloss: "mail"
 weight: 4
 family: services
 icon: icon-courrier.svg
-repo: "etabli-dev/etabli-courrier"
-site: "https://etabli-dev.github.io/etabli-courrier/"
 summary: "An offline workspace for mail, calendar, contacts, tasks, notes and feeds."
 etymology: "Courrier is the post: letters that arrive, are read and are kept."
 platforms: "Android · iOS · Linux · macOS · Windows"
 stack: "Flutter · IMAP · Nextcloud DAV"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 1
 ---
 
 ## What it does
@@ -29,9 +26,8 @@ services you configure.
 
 ## Where it stands
 
-Android and iOS are the mobile targets. The Linux desktop build runs and
-packages as a `.deb`, there is an ad-hoc macOS preview, and Windows is a CI
-target. Sending mail and Microsoft 365 sign-in are not available yet.
+Coming soon. Courrier is in preparation and not yet available. Sending mail and
+Microsoft 365 sign-in are not available yet.
 
 ## Privacy
 

@@ -4,14 +4,11 @@ gloss: "quill"
 weight: 10
 family: quotidien
 icon: icon-plume.svg
-repo: "etabli-dev/etabli-plume"
-site: "https://etabli-dev.github.io/etabli-plume/"
 summary: "A fast offline reference for LaTeX commands and snippets."
 etymology: "A plume is a quill: the pen that sets the words down."
 platforms: "Android · iOS · Desktop preview"
 stack: "Kotlin · Swift · Compose Desktop"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 1
 ---
 
 ## What it does
@@ -25,9 +22,7 @@ bibliography.
 
 ## Where it stands
 
-A signed Android development APK is on GitHub Releases. The desktop preview's
-Linux `.deb` has been built and launch-tested. Windows and macOS packages are
-built only in CI.
+Coming soon. Plume is in preparation and not yet available.
 
 ## Privacy
 

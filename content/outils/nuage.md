@@ -4,14 +4,11 @@ gloss: "cloud"
 weight: 8
 family: services
 icon: icon-nuage.svg
-repo: "etabli-dev/etabli-nuage"
-site: "https://etabli-dev.github.io/etabli-nuage/"
 summary: "Check a CSV of links and keep the results, with optional Nextcloud storage."
 etymology: "A nuage is a cloud, here one you host yourself."
 platforms: "Android · iOS · Desktop preview"
 stack: "Kotlin · Swift · Compose Desktop"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 0
 ---
 
 ## What it does
@@ -22,9 +19,8 @@ Nextcloud.
 
 ## Where it stands
 
-Builds from source. An Android development APK is prepared but not yet
-published. The desktop preview has been built and checked on Linux. A contacts,
-calendar and file browser are future work. Not affiliated with Nextcloud GmbH.
+Coming soon. Nuage is in preparation and not yet available. A contacts, calendar
+and file browser are future work. Not affiliated with Nextcloud GmbH.
 
 ## Privacy
 

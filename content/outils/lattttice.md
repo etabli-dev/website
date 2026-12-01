@@ -4,14 +4,11 @@ gloss: "game"
 weight: 12
 family: jeux
 icon: icon-lattttice.svg
-repo: "etabli-dev/etabli-lattttice"
-site: "https://etabli-dev.github.io/etabli-lattttice/"
 summary: "Four-dimensional tic-tac-toe on a 4×4×4×4 tesseract."
 etymology: "A lattice stretched by one more dimension and a few more t's."
 platforms: "Android · iOS · Web · Desktop"
 stack: "React Native · Expo · Tauri"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 1
 ---
 
 ## What it does
@@ -23,8 +20,7 @@ extra dimension the screen allows.
 
 ## Where it stands
 
-An Android development build (v0.1.0) is on GitHub Releases. The browser and
-Tauri desktop builds run from source.
+Coming soon. Lattttice is in preparation and not yet available.
 
 ## Privacy
 
