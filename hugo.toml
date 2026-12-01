@@ -9,7 +9,6 @@ enableRobotsTXT = true
   author = "R. Heller"
   description = "Établi — a workbench of tools for research, local knowledge work, self-hosted services and games."
   tagline = "Tools for research and local knowledge work."
-  github = "https://github.com/etabli-dev"
   liberapay = "https://liberapay.com/rabanheller/"
   since = 2026
 

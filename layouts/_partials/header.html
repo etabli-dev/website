@@ -11,7 +11,6 @@
         {{ with .Page }}{{ if $current.IsDescendant . }}{{ $active = true }}{{ end }}{{ end }}
         <a href="{{ .URL }}"{{ if $active }} aria-current="page"{{ end }}>{{ .Name }}</a>
       {{ end }}
-      <a href="{{ site.Params.github }}" rel="noopener">GitHub&nbsp;↗</a>
     </nav>
   </div>
 </header>

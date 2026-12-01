@@ -3,8 +3,8 @@
 - title: No tracking
   text: The suite runs no analytics service. Credentials for your servers are kept in the platform's secure storage.
 - title: Offline where it can be
-  text: Games, references and bundled examples run without a network. Each repository states which workflows need one.
+  text: Games, references and bundled examples run without a network. Each app's privacy page states which workflows need one.
 - title: Stated scope
-  text: Every README separates what is implemented and verified from what is planned. A development build is not a store release.
+  text: Each tool's page separates what it does from what is still planned. All tools are coming soon.
 - title: One family
   text: The tools share the Coder design vocabulary (a green tile, restrained borders, monospaced values) and light, dark and system themes.

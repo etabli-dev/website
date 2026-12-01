@@ -4,14 +4,11 @@ gloss: "game"
 weight: 11
 family: jeux
 icon: icon-branchxo.svg
-repo: "etabli-dev/etabli-branchxo"
-site: "https://etabli-dev.github.io/etabli-branchxo/"
 summary: "Multiverse tic-tac-toe: scrub back through the timeline and branch into another game."
 etymology: "Branches and noughts and crosses: every move can open a new timeline."
 platforms: "Android · iOS · Web · Desktop"
 stack: "React Native · Expo · Tauri"
 licence: "AGPL-3.0-only, or a commercial licence"
-release: 1
 ---
 
 ## What it does
@@ -25,5 +22,10 @@ tree of universes, not a single line.
 
 ## Where it stands
 
-An Android development build (v0.1.0) is on GitHub Releases. The browser and
-Tauri desktop builds run from source.
+Coming soon. BranchXO is in preparation and not yet available.
+
+## Privacy
+
+BranchXO makes no network connections. The game is saved on the device; there is
+no analytics or tracking. Details: [what BranchXO stores and
+sends](../../privacy/branchxo/).
