@@ -32,3 +32,9 @@ releases are planned. Desktops are not a target: they already have native R
 and Python.
 
 Runtime licences (WebR is GPL) are listed in the repository's `THIRD_PARTY.md`.
+
+## Privacy
+
+Atelier runs your code on the device and uses the network only when you install
+a package. There is no analytics or tracking. Details: [what Atelier stores and
+sends](../../privacy/atelier/).

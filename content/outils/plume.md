@@ -28,3 +28,9 @@ bibliography.
 A signed Android development APK is on GitHub Releases. The desktop preview's
 Linux `.deb` has been built and launch-tested. Windows and macOS packages are
 built only in CI.
+
+## Privacy
+
+Plume makes no network connections. Favourites stay on the device; there is no
+analytics or tracking. Details: [what Plume stores and
+sends](../../privacy/plume/).

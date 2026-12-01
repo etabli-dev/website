@@ -28,3 +28,10 @@ tag, correspondent and document-type filters.
 A debug-signed Android development APK (v0.1.0) is on GitHub Releases. iOS
 builds from source. Uploading, deleting and editing documents are not
 implemented. Desktops are not a target; use the Paperless-ngx web interface.
+
+## Privacy
+
+Doc connects only to your Paperless-ngx server, an optional chat server you set
+up and scanners on your local network. Tokens stay in the Keychain or the
+Android Keystore; there is no analytics or tracking. Details: [what Doc stores
+and sends](../../privacy/doc/).

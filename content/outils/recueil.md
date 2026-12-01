@@ -31,3 +31,10 @@ Phases 1 and 2 are in the tree, unreleased. It builds and runs from a source
 checkout. A Tauri desktop client for a running server exists; its Linux build
 has been launched, and the Windows and macOS builds have not yet run in CI.
 Mobile clients are planned for a later phase.
+
+## Privacy
+
+The Recueil apps connect only to your own Recueil server. Barcode scanning uses
+Google's on-device ML Kit, which according to Google sends performance and usage
+metrics to Google. Details: [what Recueil stores and
+sends](../../privacy/recueil/).

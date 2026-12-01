@@ -26,3 +26,9 @@ Table browses the tables and rows of one configured SeaTable base.
 A debug-signed Android development APK (v0.1.0) is on GitHub Releases. Editing
 rows and choosing between several bases are not exposed yet, and further
 pagination is deferred.
+
+## Privacy
+
+Table connects only to your SeaTable server. The API token stays in the Keychain
+or the Android Keystore; there is no analytics or tracking. Details: [what Table
+stores and sends](../../privacy/table/).

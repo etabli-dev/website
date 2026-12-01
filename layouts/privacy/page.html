@@ -1,0 +1,24 @@
+{{ define "main" }}
+{{ $tool := site.GetPage .Params.tool }}
+{{ $app := .Params.app }}
+<article class="wrap page privacy">
+  <header class="page-head outil-head">
+    {{ with $tool }}<img class="tile tile-lg" src="{{ printf "icons/%s" .Params.icon | relURL }}" alt="" width="96" height="96">{{ end }}
+    <div>
+      <p class="eyebrow"><a href="{{ .CurrentSection.RelPermalink }}">Privacy</a>{{ with $tool }} · <a href="{{ .RelPermalink }}">{{ .Title }}</a>{{ end }}</p>
+      <h1>What {{ $app }} stores and sends</h1>
+      {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
+    </div>
+  </header>
+  <div class="prose">
+    {{ .Content }}
+    <h2 id="contact">Contact</h2>
+    <p>Questions about privacy in {{ $app }}: <a href="mailto:etabli.dev@outlook.com">etabli.dev@outlook.com</a>. {{ $app }} is published by {{ site.Params.author }}; the postal address and legal details are in the <a href="{{ "impressum/" | relURL }}">Impressum</a>. This website has its own privacy notice, in German: <a href="{{ "datenschutz/" | relURL }}">Datenschutz</a>.</p>
+    {{ with .Params.checked }}<p class="checked">Checked against {{ $app }}'s source code on {{ time.Format "2 January 2006" . }}.</p>{{ end }}
+  </div>
+  <nav class="pager" aria-label="Privacy pages">
+    <a class="prev" href="{{ .CurrentSection.RelPermalink }}"><span>Privacy</span>← All apps</a>
+    {{ with $tool }}<a class="next" href="{{ .RelPermalink }}"><span>Outils</span>{{ .Title }} →</a>{{ end }}
+  </nav>
+</article>
+{{ end }}

@@ -28,6 +28,7 @@
         <dt>Repository</dt><dd><a href="https://github.com/{{ .Params.repo }}" rel="noopener"><code>{{ .Params.repo }}</code></a></dd>
         {{ with .Params.site }}<dt>Project site</dt><dd><a href="{{ . }}"><code>{{ replace (strings.TrimSuffix "/" (strings.TrimPrefix "https://" .)) "/" "/<wbr>" | safeHTML }}</code></a></dd>{{ end }}
         <dt>Licence</dt><dd>{{ .Params.licence }}</dd>
+        {{ with site.GetPage (printf "/privacy/%s" .File.ContentBaseName) }}<dt>Privacy</dt><dd><a href="{{ .RelPermalink }}">What it stores and sends</a></dd>{{ end }}
       </dl>
     </aside>
   </div>

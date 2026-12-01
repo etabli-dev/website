@@ -25,3 +25,9 @@ Nextcloud.
 Builds from source. An Android development APK is prepared but not yet
 published. The desktop preview has been built and checked on Linux. A contacts,
 calendar and file browser are future work. Not affiliated with Nextcloud GmbH.
+
+## Privacy
+
+Nuage contacts the links you supply and, if you set it up, your Nextcloud.
+Results stay on the device until you share or upload them; there is no analytics
+or tracking. Details: [what Nuage stores and sends](../../privacy/nuage/).

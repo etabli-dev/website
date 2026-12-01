@@ -27,3 +27,9 @@ tree of universes, not a single line.
 
 An Android development build (v0.1.0) is on GitHub Releases. The browser and
 Tauri desktop builds run from source.
+
+## Privacy
+
+BranchXO makes no network connections. The game is saved on the device; there is
+no analytics or tracking. Details: [what BranchXO stores and
+sends](../../privacy/branchxo/).

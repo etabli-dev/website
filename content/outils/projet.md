@@ -26,3 +26,9 @@ Projet lists your OpenProject projects and the work packages assigned to you.
 
 A debug-signed Android development APK (v0.1.0) is on GitHub Releases. Changing
 assignments is not implemented.
+
+## Privacy
+
+Projet connects only to your OpenProject server. The API token stays in the
+Keychain or the Android Keystore; there is no analytics or tracking. Details:
+[what Projet stores and sends](../../privacy/projet/).

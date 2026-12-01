@@ -25,3 +25,9 @@ extra dimension the screen allows.
 
 An Android development build (v0.1.0) is on GitHub Releases. The browser and
 Tauri desktop builds run from source.
+
+## Privacy
+
+Lattttice makes no network connections. The game is saved on the device; there
+is no analytics or tracking. Details: [what Lattttice stores and
+sends](../../privacy/lattttice/).

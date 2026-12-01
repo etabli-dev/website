@@ -32,3 +32,10 @@ services you configure.
 Android and iOS are the mobile targets. The Linux desktop build runs and
 packages as a `.deb`, there is an ad-hoc macOS preview, and Windows is a CI
 target. Sending mail and Microsoft 365 sign-in are not available yet.
+
+## Privacy
+
+Courrier connects to the servers and feeds you add and keeps passwords in secure
+storage. Remote images in mail stay blocked until you allow them; there is no
+analytics or tracking. Details: [what Courrier stores and
+sends](../../privacy/courrier/).

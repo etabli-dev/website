@@ -1,0 +1,24 @@
+{{ define "main" }}
+<div class="wrap page">
+  <header class="page-head">
+    <p class="eyebrow">Établi</p>
+    <h1>{{ .Title }}</h1>
+    {{ with .Params.lede }}<p class="lede">{{ . }}</p>{{ end }}
+  </header>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  <ul class="tools privacy-list">
+    {{ range .Pages.ByTitle }}
+    {{ $tool := site.GetPage .Params.tool }}
+    <li>
+      <a class="card tool" href="{{ .RelPermalink }}">
+        {{ with $tool }}<img class="tile" src="{{ printf "icons/%s" .Params.icon | relURL }}" alt="" width="56" height="56" loading="lazy">{{ end }}
+        <div class="tool-body">
+          <h3>{{ .Params.app }}</h3>
+          <p>{{ .Params.summary }}</p>
+        </div>
+      </a>
+    </li>
+    {{ end }}
+  </ul>
+</div>
+{{ end }}

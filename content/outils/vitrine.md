@@ -30,3 +30,9 @@ run on the device, without a Shiny server.
 Android development builds are produced from source. Unsigned iOS simulator and
 device Release builds have been verified. Store releases are planned. Desktops
 run Shiny natively and are not a target.
+
+## Privacy
+
+Vitrine runs apps on the device and downloads only from addresses you type.
+There is no analytics or tracking. Details: [what Vitrine stores and
+sends](../../privacy/vitrine/).

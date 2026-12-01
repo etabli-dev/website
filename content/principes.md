@@ -9,7 +9,8 @@ lede: "The rules every tool on the bench follows, and where each repository docu
 The suite has no shared hosted account and no Établi backend. Server clients
 (Courrier, Doc, Table, Projet, Nuage) connect only to the services you configure
 and need your own credentials. How credentials are stored, what is cached,
-how backups behave and which hosts are contacted is documented per repository.
+how backups behave and which hosts are contacted is documented per repository. Each app's
+[privacy page](../privacy/) sums it up.
 
 ## No tracking
 

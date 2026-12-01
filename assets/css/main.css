@@ -460,6 +460,11 @@ a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
 .facts dd:last-child { margin-bottom: 0; }
 .facts code { font-size: 0.85rem; background: none; border: 0; padding: 0; }
 
+/* Privacy pages */
+
+.privacy-list { margin-top: 1rem; }
+.checked { color: var(--muted); font-size: 0.9rem; margin-top: 2rem; }
+
 .pager {
   display: flex;
   justify-content: space-between;
