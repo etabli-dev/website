@@ -7,7 +7,7 @@ lede: "The rules every tool on the bench follows."
 ## Your device, your server
 
 The suite has no shared hosted account and no Établi backend. Server clients
-(Courrier, Doc, Table, Projet, Nuage) connect only to the services you configure
+(Doc, Table, Projet) connect only to the services you configure
 and need your own credentials. Each app's [privacy page](../privacy/) sets
 out how credentials are stored, what is kept on the device and which hosts are
 contacted.
@@ -40,11 +40,11 @@ and accessibility are checked per app.
 
 ## Licences
 
-Since 22 November 2026 the apps (Atelier, Vitrine, Courrier, Doc, Table,
-Projet, Nuage, Focus, Plume, BranchXO and Lattttice) are dual-licensed: the
+Since 22 November 2026 the apps (Atelier, Vitrine, Doc, Table, Projet,
+Focus, Plume, BranchXO and Lattttice) are dual-licensed: the
 GNU Affero General Public License, version 3 only (AGPL-3.0-only), or a
 commercial licence from the copyright holder (etabli.dev@outlook.com). Recueil
-is proprietary, all rights reserved. Versions published earlier remain
+is proprietary, all rights reserved. Courrier and Nuage were archived on 8 December 2026; their published sources keep these licences. Versions published earlier remain
 under their earlier licences (Apache-2.0; AGPL-3.0 for Recueil). Third-party components
 keep their own licences; Atelier and Vitrine list WebR (GPL)
 and their other runtime components in the app's third-party notices.
