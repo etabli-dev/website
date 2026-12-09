@@ -18,6 +18,8 @@ tag, correspondent and document-type filters.
 
 - Shows titles, dates, original filenames and tags.
 - On iOS, downloaded originals open in Quick Look.
+- On iPhone and iPad, a LaTeX tab holds an offline reference of 123 commands
+  and 10 snippets with search, copy and favourites (formerly Établi Plume).
 - Needs your own HTTPS server and API token.
 
 ## Where it stands

@@ -5,7 +5,7 @@ tool: "/outils/doc"
 description: "What Doc stores on your device, which servers it connects to, and how to delete its data."
 summary: "Your own Paperless-ngx server, an optional chat server you set up, and scanners on your local network."
 lede: "Doc is a client for your own Paperless-ngx server. It keeps settings and the offline copies you choose on your device, keeps tokens in the Keychain, connects only to servers you set up, and has no analytics or tracking."
-checked: 2026-12-01
+checked: 2026-12-09
 ---
 
 ## On your device
@@ -17,6 +17,9 @@ checked: 2026-12-01
 - A diagnostics list of up to 100 recent requests records only the time, the
   request type, the area (such as "documents") and the HTTP status: no server
   address, document numbers, content or credentials.
+- On iPhone and iPad, the favourites and recently used commands of the LaTeX
+  reference are stored as app preferences. The reference itself is bundled and
+  works offline.
 - Chat conversations are not saved. They stay in memory while the app is open.
 - On iPhone and iPad, App Lock (off unless you turn it on) uses Face ID,
   Touch ID or your passcode through iOS. Doc only learns whether unlocking
