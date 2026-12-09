@@ -3,9 +3,9 @@ title: "Focus privacy"
 app: "Focus"
 tool: "/outils/focus"
 description: "What Focus stores on your device, which servers it connects to, and how to delete its data."
-summary: "Your focus history on the device; optionally your own Interstice server and your calendars."
-lede: "Focus records focused work on your device. It connects only to an Interstice server you set up and reads the calendars you choose, and it has no analytics or tracking."
-checked: 2026-12-01
+summary: "Your focus history on the device; optionally your own Interstice server, your calendars and your Établi hub for the assistant."
+lede: "Focus records focused work on your device. It connects only to an Interstice server and an Établi hub you set up and reads the calendars you choose, and it has no analytics or tracking."
+checked: 2026-12-09
 ---
 
 ## On your device
@@ -50,6 +50,17 @@ Focus works without a network. It connects only to what you set up:
   connection. On Android and desktop, Focus offers an optional FlowSavvy
   connection; only after you add a FlowSavvy API key does it send focus
   minutes and task completions to FlowSavvy.
+- **Your Établi hub, for the assistant.** On iPhone and iPad, the Assistant
+  button connects to an Établi hub, a server you run yourself, at the address in
+  Settings → Assistant, which is stored with the app preferences. Focus asks the
+  hub whether the assistant is set up, in a request that carries no content and
+  names only the app and its version, and shows the button only when it is. Only
+  when you tap Start does Focus send your request to the hub. From a task, it
+  also sends the task's ID. Nothing else from the app goes along. The hub reads
+  what the assistant needs from your servers under the rules set there and
+  passes the request to the language models configured on it. Changes the
+  assistant proposes are made only after you approve them. Runs and saved
+  templates stay on the hub; Focus keeps no copy of them.
 - Links in Settings → About open in your browser only when you tap them.
 
 ## No analytics or tracking

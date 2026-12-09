@@ -3,9 +3,9 @@ title: "Projet privacy"
 app: "Projet"
 tool: "/outils/projet"
 description: "What Projet stores on your device, which servers it connects to, and how to delete its data."
-summary: "Your OpenProject server, with a personal API token kept in the Keychain."
-lede: "Projet lists your OpenProject projects and work packages. It keeps the server address and API token on your device, connects only to the OpenProject server you enter, and has no analytics or tracking."
-checked: 2026-12-01
+summary: "Your OpenProject server, with a personal API token kept in the Keychain, and your Établi hub for the assistant."
+lede: "Projet lists your OpenProject projects and work packages. It keeps the server address and API token on your device, connects only to the OpenProject server you enter and, for the optional assistant, your own Établi hub, and has no analytics or tracking."
+checked: 2026-12-09
 ---
 
 ## On your device
@@ -28,7 +28,7 @@ checked: 2026-12-01
 
 ## Network connections
 
-Projet connects only to the OpenProject server you enter:
+Projet connects only to the OpenProject server you enter and, for the assistant, your Établi hub:
 
 - **Your OpenProject server**, over HTTPS with normal certificate checks.
   Projet sends your token as a bearer token. If the server refuses that while
@@ -37,6 +37,18 @@ Projet connects only to the OpenProject server you enter:
 - Changes you make, such as a new work-package subject, are sent to that
   server when you save them. Redirects that would carry your credentials to
   another address are refused.
+- **Your Établi hub, for the assistant.** On iPhone and iPad, the Assistant
+  button connects to an Établi hub, a server you run yourself, at the address in
+  Settings → Assistant, which is stored with the app preferences. Projet asks
+  the hub whether the assistant is set up, in a request that carries no content
+  and names only the app and its version, and shows the button only when it is.
+  Only when you tap Start does Projet send your request to the hub. From a work
+  package, it also sends the numbers of the work package and its project.
+  Nothing else from the app goes along. The hub reads what the assistant needs
+  from your servers under the rules set there and passes the request to the
+  language models configured on it. Changes the assistant proposes are made only
+  after you approve them. Runs and saved templates stay on the hub; Projet keeps
+  no copy of them.
 - Links in Settings → About open in your browser only when you tap them.
 
 ## No analytics or tracking

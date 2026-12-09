@@ -3,7 +3,7 @@ title: "Doc privacy"
 app: "Doc"
 tool: "/outils/doc"
 description: "What Doc stores on your device, which servers it connects to, and how to delete its data."
-summary: "Your own Paperless-ngx server, an optional chat server you set up, and scanners on your local network."
+summary: "Your own Paperless-ngx server, an optional chat server you set up, your Établi hub for the assistant, and scanners on your local network."
 lede: "Doc is a client for your own Paperless-ngx server. It keeps settings and the offline copies you choose on your device, keeps tokens in the Keychain, connects only to servers you set up, and has no analytics or tracking."
 checked: 2026-12-09
 ---
@@ -54,6 +54,18 @@ Doc connects only to servers you set up:
 - **Scanners on your local network.** When you open Network Scanner, Doc looks
   for eSCL (AirScan) scanners with Bonjour and talks directly to the scanner you
   choose. Scans stay on the device until you upload them.
+- **Your Établi hub, for the assistant.** On iPhone and iPad, the Assistant
+  button connects to an Établi hub, a server you run yourself, at the address in
+  Settings → Assistant, which is stored with the app preferences. Doc asks the
+  hub whether the assistant is set up, in a request that carries no content and
+  names only the app and its version, and shows the button only when it is. Only
+  when you tap Start does Doc send your request to the hub. From a document, it
+  also sends the document's number and the host name of its Paperless-ngx
+  server, never its full address or your token. Nothing else from the app goes
+  along. The hub reads what the assistant needs from your servers under the
+  rules set there and passes the request to the language models configured on
+  it. Changes the assistant proposes are made only after you approve them. Runs
+  and saved templates stay on the hub; Doc keeps no copy of them.
 - Links in Settings → About open in your browser only when you tap them.
 
 ## No analytics or tracking

@@ -26,6 +26,7 @@ assignments is not implemented yet.
 
 ## Privacy
 
-Projet connects only to your OpenProject server. The API token stays in the
+Projet connects only to your OpenProject server and, on iPhone and iPad, for the
+optional Assistant button, to your own Établi hub. The API token stays in the
 Keychain or the Android Keystore; there is no analytics or tracking. Details:
 [what Projet stores and sends](../../privacy/projet/).

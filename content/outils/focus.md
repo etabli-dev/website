@@ -28,5 +28,6 @@ Coming soon. Focus is in preparation and not yet available.
 ## Privacy
 
 Focus keeps your history on the device and connects only to an Interstice server
-you set up and the calendars you choose. There is no analytics or tracking.
+you set up, the calendars you choose and, on iPhone and iPad, for the optional
+Assistant button, to your own Établi hub. There is no analytics or tracking.
 Details: [what Focus stores and sends](../../privacy/focus/).
