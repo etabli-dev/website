@@ -20,10 +20,9 @@ website uses self-hosted, cookie-free statistics; see the
 
 ## Offline where it can be
 
-Games, Plume's reference and the bundled examples in Atelier and Vitrine run
-without a network. Imported scripts, Shiny apps and checked web pages can
-request external resources: Atelier and Vitrine are not sandboxes for untrusted
-code.
+Games, Doc's LaTeX reference and the bundled examples in Atelier run without a
+network. Imported scripts, Shiny apps and checked web pages can request
+external resources: Atelier is not a sandbox for untrusted code.
 
 ## Stated scope
 
@@ -40,11 +39,11 @@ and accessibility are checked per app.
 
 ## Licences
 
-Since 22 November 2026 the apps (Atelier, Vitrine, Doc, Table, Projet,
-Focus, Plume, BranchXO and Lattttice) are dual-licensed: the
+Since 22 November 2026 the apps (Atelier, Doc, Table, Projet,
+Focus, BranchXO and Lattttice) are dual-licensed: the
 GNU Affero General Public License, version 3 only (AGPL-3.0-only), or a
 commercial licence from the copyright holder (etabli.dev@outlook.com). Recueil
-is proprietary, all rights reserved. Courrier and Nuage were archived on 8 December 2026; their published sources keep these licences. Versions published earlier remain
+is proprietary, all rights reserved. Courrier and Nuage were archived on 8 December 2026, Plume and Vitrine on 9 December 2026 after Doc and Atelier took over their features; their published sources keep these licences. Versions published earlier remain
 under their earlier licences (Apache-2.0; AGPL-3.0 for Recueil). Third-party components
-keep their own licences; Atelier and Vitrine list WebR (GPL)
-and their other runtime components in the app's third-party notices.
+keep their own licences; Atelier lists WebR (GPL)
+and its other runtime components in the app's third-party notices.

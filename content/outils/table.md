@@ -25,6 +25,7 @@ choosing between several bases are not exposed yet.
 
 ## Privacy
 
-Table connects only to your SeaTable server. The API token stays in the Keychain
-or the Android Keystore; there is no analytics or tracking. Details: [what Table
-stores and sends](../../privacy/table/).
+Table connects only to your SeaTable server and, on iPhone and iPad, for the
+optional Assistant button, to your own Établi hub. The API token stays in the
+Keychain or the Android Keystore; there is no analytics or tracking. Details:
+[what Table stores and sends](../../privacy/table/).
